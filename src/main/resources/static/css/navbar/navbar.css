@@ -1,0 +1,173 @@
+/*region desktop*/
+*{
+    /*border: 1px solid black;*/
+    padding: 0;
+    margin: 0
+}
+
+#navFragment{
+    width: 100vw;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2f1793;
+
+    padding: 10px 5px;
+}
+
+#head-link{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#head-link>h1{
+    font-family: "DM Sans";
+    color: #fff;
+}
+
+#head-link>ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+
+    list-style-type: none;
+}
+
+#head-link>ul>li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-family: "DejaVu Sans Condensed";
+    color: #ffffff;
+}
+#head-link>ul>li>a{text-decoration: none;color: white}
+#auth{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+}
+
+#signinBtn{
+    background-color: #2f1793;
+    font-family: "DejaVu Sans Condensed";
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+#menuBtn{
+    background-color: #2f1793;
+    font-family: "DejaVu Sans Condensed";
+    border: solid 1px #ffffff;
+    padding: 0px 5px;
+    color: #ffffff;
+    font-size: 20px;
+    display: none;
+}
+
+#signupBtnNav{
+    background-color: #2f1793;
+    font-family: "DejaVu Sans Condensed";
+    border: solid 1px #ffffff;
+    padding: 0px 5px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+#auth>div>button>a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+#logoutBtn{
+    background-color: #2f1793;
+    font-family: "DejaVu Sans Condensed";
+    border: solid 1px #ffffff;
+    padding: 0px 5px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+#logoutBtn>a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/*endregion*/
+
+#mobileMenu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 10px 0px;
+
+    border-bottom: solid 1px #2f1793;
+}
+
+#mobileMenu>h3{
+    font-family: "DejaVu Sans Condensed";
+}
+
+#mobileMenu>h3>a{text-decoration: none;color: black }
+
+#mobileMenu>div>button{
+    background-color: #2f1793;
+    font-family: "DejaVu Sans Condensed";
+    border: solid 1px #ffffff;
+    padding: 5px 5px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+#mobileMenu>div>button>a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+}
+#mobileLogoutBtn{
+    background-color: #2f1793;
+    font-family: "DejaVu Sans Condensed";
+    border: solid 1px #ffffff;
+    padding: 5px 5px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+#mobileLogoutBtn>a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+@media screen and (max-width: 768px) {
+
+    #head-link>ul{
+        display: none;
+    }
+
+    #signinBtn,#signupBtnNav,#logoutBtn{
+        display: none;
+    }
+
+    #menuBtn{
+        background-color: #2f1793;
+        font-family: "DejaVu Sans Condensed";
+        border: solid 1px #ffffff;
+        padding: 0px 5px;
+        color: #ffffff;
+        font-size: 20px;
+        display: block;
+    }
+
+}
